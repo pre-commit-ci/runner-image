@@ -1,26 +1,26 @@
-runner-image:2026-11-02-993272b-full
+runner-image:2026-12-22-73dc072-full
 ====================================
 
 to pull this image:
 
 ```bash
-docker pull ghcr.io/pre-commit-ci/runner-image:2026-11-02-993272b-full
+docker pull ghcr.io/pre-commit-ci/runner-image:2026-12-22-73dc072-full
 ```
 
 digests:
 
 ```python
-IMAGE = 'runner-image:2026-11-02-993272b'
+IMAGE = 'runner-image:2026-12-22-73dc072'
 DIGESTS = (
     Image(
         name='public.ecr.aws/k7o0k5z0/pre-commit-ci-runner-image',
-        minimal='sha256:412dd44a286cbcf5fb478a264c05d108943b13ffc1904422c625cdb608795300',  # noqa: E501
-        full='sha256:d24c2a87b666c7b97f259c9f0be53549ff4e5ca4b1f98986d521be2c480199bf',  # noqa: E501
+        minimal='sha256:3afe65c36837f12817bea106a0c0508e1534dcab010cc54048e665b3e81089af',  # noqa: E501
+        full='sha256:83ca948c0aa748eaf7ad50d62c0a4a4216df7b8e0d26a1a6a76ed3cd080e72e1',  # noqa: E501
     ),
     Image(
         name='ghcr.io/pre-commit-ci/runner-image',
-        minimal='sha256:412dd44a286cbcf5fb478a264c05d108943b13ffc1904422c625cdb608795300',  # noqa: E501
-        full='sha256:d24c2a87b666c7b97f259c9f0be53549ff4e5ca4b1f98986d521be2c480199bf',  # noqa: E501
+        minimal='sha256:3afe65c36837f12817bea106a0c0508e1534dcab010cc54048e665b3e81089af',  # noqa: E501
+        full='sha256:83ca948c0aa748eaf7ad50d62c0a4a4216df7b8e0d26a1a6a76ed3cd080e72e1',  # noqa: E501
     ),
 )
 ```
@@ -35,7 +35,7 @@ filelock==4.2.4
 identify==2.6.20
 nodeenv==1.11.0
 packaging==26.3
-pip==26.2.2
+pip==26.3.1
 platformdirs==4.13.5
 pre_commit==4.7.0
 python-discovery==1.6.4
@@ -60,10 +60,10 @@ default `python` / `python3`
 
 ```console
 $ python --version --version
-Python 3.14.10 (main, Oct 26 2026, 15:29:55) [GCC 13.3.0]
+Python 3.14.11 (main, Dec  8 2026, 20:54:55) [GCC 13.3.0]
 
 $ python3 --version --version
-Python 3.14.10 (main, Oct 26 2026, 15:29:55) [GCC 13.3.0]
+Python 3.14.11 (main, Dec  8 2026, 20:54:55) [GCC 13.3.0]
 ```
 
 others
@@ -73,13 +73,13 @@ $ python3.11 --version --version
 Python 3.11.18 (main, Oct 26 2026, 15:28:55) [GCC 13.3.0]
 
 $ python3.12 --version --version
-Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+Python 3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]
 
 $ python3.13 --version --version
 Python 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
 
 $ python3.15 --version --version
-Python 3.15.2 (main, Oct 26 2026, 15:27:56) [GCC 13.3.0]
+Python 3.15.3 (main, Dec  8 2026, 20:51:41) [GCC 13.3.0]
 
 $ pypy3 --version --version
 Python 3.9.18 (7.3.15+dfsg-1build3, Apr 01 2024, 03:12:48)
