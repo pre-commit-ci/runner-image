@@ -1,16 +1,16 @@
-runner-image:2026-12-22-73dc072-full
+runner-image:2026-12-29-bffe290-full
 ====================================
 
 to pull this image:
 
 ```bash
-docker pull ghcr.io/pre-commit-ci/runner-image:2026-12-22-73dc072-full
+docker pull ghcr.io/pre-commit-ci/runner-image:2026-12-29-bffe290-full
 ```
 
 digests:
 
 ```python
-IMAGE = 'runner-image:2026-12-22-73dc072'
+IMAGE = 'runner-image:2026-12-29-bffe290'
 DIGESTS = (
     Image(
         name='public.ecr.aws/k7o0k5z0/pre-commit-ci-runner-image',
